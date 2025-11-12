@@ -1,7 +1,7 @@
 # test-Repo
 # 🧪 Test Repo for Black-Box Testing
 
-This repository is created **only for testing** the AI Pull Request Reviewer script.  
+This repository is  created **only for testing** the AI Pull Request Reviewer script.  
 It helps verify how the script fetches diffs, runs an AI code review, and posts a comment back to GitHub.
 
 ---
