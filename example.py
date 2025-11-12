@@ -1,1 +1,1 @@
-def add(a, b):\n    return a + b\n\nprint(add(2, 3))
+def multiply(a, b):\n    return a * b\n\nprint(multiply(3, 4))
