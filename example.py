@@ -1,1 +1,6 @@
-def add(a, b):\n    return a + b\n\nprint(add(2, 3))
+def divide(a, b):
+    # Missing try/except
+    result = a / b
+    print(f"Result: {result}")
+
+divide(10, 0)
